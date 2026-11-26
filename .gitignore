@@ -6,6 +6,20 @@
 __pycache__/
 *.py[cod]
 .venv/
+venv/
 
-# IDE
+# Node.js
+node_modules/
+dist/
+
+# IDE and tools
 .vscode/
+.codex/
+
+# OS files
+.DS_Store
+Thumbs.db
+# IDE and tools
+.vscode/
+.codex/
+
