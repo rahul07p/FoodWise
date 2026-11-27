@@ -1,4 +1,5 @@
 from fastapi.middleware.cors import CORSMiddleware
+from app.routes.restaurants import router as restaurants_router
 from app.routes.compare import router as compare_router
 from app.routes.locations import router as locations_router
 from app.routes.search import router as search_router
@@ -21,6 +22,7 @@ app.add_middleware(
 app.include_router(compare_router)
 app.include_router(search_router)
 app.include_router(locations_router)
+app.include_router(restaurants_router)
 
 
 @app.get("/")
